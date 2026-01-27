@@ -1,4 +1,7 @@
 FROM docker.io/library/alpine:latest
 
-# RUN ...
+RUN apk add --no-cache \
+    envsubst \
+    gettext
+
 # CMD [...]
